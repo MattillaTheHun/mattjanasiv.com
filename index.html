@@ -81,10 +81,6 @@ h1{font-size:clamp(36px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:
 .repo:hover{text-decoration:underline}
 .plain{margin:0 0 14px;font-size:18px;line-height:1.5}
 .card .tech{font:12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
-.card figure.panel{background:#0f1114;color:#d7d9dc;font:13px/1.7 var(--mono);padding:22px 24px;border-bottom:1px solid var(--line);overflow-x:auto}
-.panel .h{color:#8b9099;display:block;margin-bottom:6px}
-.panel .up{color:#7ccf8a}.panel .dn{color:#e8782a}.panel .eq{color:#8b9099}
-.panel .sum{display:block;margin-top:10px;color:#fff}
 .note{font-size:13px;color:var(--muted);margin:-8px 0 16px}
 
 .personal p{max-width:40em;margin:0}
@@ -135,12 +131,8 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
     <p class="tag" id="projects">Projects</p>
 
     <article class="card">
-      <figure class="panel" aria-label="The coach's weekly progression rule">
-        <span class="h"># weekly rule, applied to every exercise</span>
-        <span class="up">&uarr; hit the top of the rep range on every set &rarr; add weight</span><br>
-        <span class="eq">= in between &rarr; keep the weight, chase more reps</span><br>
-        <span class="dn">&darr; fell short of the range &rarr; back off ~10%</span>
-        <span class="sum">first automatic update: 10 increases, 2 back-offs</span>
+      <figure class="dark">
+        <img src="img/coach-loop.webp" width="1400" height="787" loading="lazy" alt="Diagram of the AI agent's weekly loop: 1 Lift, I train and log sets on my watch; 2 Read, the agent pulls every set from my workout app; 3 Decide, one rule per exercise; 4 Update, next week's plan pushed to my app and calendar. First weekly update: 14 sessions logged, 10 weights raised, 2 backed off.">
       </figure>
       <div class="body">
         <h3>AI Strength Coach</h3>
