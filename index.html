@@ -86,8 +86,7 @@ h1{font-size:clamp(36px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:
 /* path */
 .path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
 .path li{position:relative}
-.path li:not(:last-child)::after{content:"";position:absolute;top:27px;right:-34px;width:28px;height:2px;background:var(--accent)}
-.path li:not(:last-child)::before{content:"";position:absolute;top:23px;right:-35px;width:8px;height:8px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg)}
+.path li:not(:last-child)::after{content:"";position:absolute;top:0;height:56px;left:56px;right:-40px;background:var(--accent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat}
 .path .ic{width:56px;height:56px;border:1px solid var(--line);border-radius:4px;background:var(--surface);display:grid;place-items:center;margin-bottom:14px}
 .path .ic svg{width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .path li:last-child .ic{border-color:var(--accent)}
@@ -112,8 +111,7 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
   .path{grid-template-columns:1fr;gap:34px}
   .path li{display:grid;grid-template-columns:56px 1fr;column-gap:16px}
   .path .ic{margin:0;grid-row:span 3}
-  .path li:not(:last-child)::after{top:auto;bottom:-29px;left:27px;right:auto;width:2px;height:24px}
-  .path li:not(:last-child)::before{top:auto;bottom:-30px;left:24px;right:auto;transform:rotate(135deg)}
+  .path li:not(:last-child)::after{top:56px;bottom:-34px;height:auto;left:0;right:auto;width:56px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 30'%3E%3Cpath d='M6 1v27M1 23l5 5 5-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px 30px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 30'%3E%3Cpath d='M6 1v27M1 23l5 5 5-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px 30px no-repeat}
   section{margin-top:48px}
   footer{padding:24px 16px 40px}
 }
