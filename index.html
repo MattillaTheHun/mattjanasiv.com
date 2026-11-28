@@ -84,16 +84,16 @@ h1{font-size:clamp(36px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:
 .note{font-size:13px;color:var(--muted);margin:-8px 0 16px}
 
 /* path */
-.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:28px}
 .path li{position:relative}
-.path li:not(:last-child)::after{content:"";position:absolute;top:0;height:56px;left:56px;right:-40px;background:var(--accent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat}
+.path li:not(:last-child)::after{content:"";position:absolute;top:0;height:56px;left:56px;right:-28px;background:var(--accent);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 12'%3E%3Cpath d='M1 6h27M23 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/30px 12px no-repeat}
 .path .ic{width:56px;height:56px;border:1px solid var(--line);border-radius:4px;background:var(--surface);display:grid;place-items:center;margin-bottom:14px}
 .path .ic svg{width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .path li:last-child .ic{border-color:var(--accent)}
 .path li:last-child .ic svg{stroke:var(--accent)}
-.path h3{font-size:16px;margin:0 0 2px;letter-spacing:-.01em}
+.path h3{font-size:15px;margin:0 0 2px;letter-spacing:-.01em}
 .path .yr{display:block;font:12px/1.4 var(--mono);color:var(--muted);margin-bottom:6px}
-.path p{font-size:14px;line-height:1.45;color:var(--muted);margin:0}
+.path p{font-size:13px;line-height:1.45;color:var(--muted);margin:0}
 .thread{font:12px/1 var(--mono);letter-spacing:.08em;color:var(--accent);margin:22px 0 22px;text-transform:uppercase}
 .why{max-width:40em;margin:0}
 
@@ -111,6 +111,7 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
   .path{grid-template-columns:1fr;gap:34px}
   .path li{display:grid;grid-template-columns:56px 1fr;column-gap:16px}
   .path .ic{margin:0;grid-row:span 3}
+  .path h3{font-size:16px}.path p{font-size:14px}
   .path li:not(:last-child)::after{top:56px;bottom:-34px;height:auto;left:0;right:auto;width:56px;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 30'%3E%3Cpath d='M6 1v27M1 23l5 5 5-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px 30px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 30'%3E%3Cpath d='M6 1v27M1 23l5 5 5-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px 30px no-repeat}
   section{margin-top:48px}
   footer{padding:24px 16px 40px}
@@ -148,6 +149,11 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
   <section aria-labelledby="mypath">
     <p class="tag" id="mypath">My path</p>
     <ol class="path">
+      <li>
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8.5" y="5" width="6" height="14" rx="2"/><path d="M8.5 9h6M8.5 12h6M8.5 15h6"/><path d="M11.5 5V2.5h6v2.3"/><circle cx="17.5" cy="6.4" r="1.6"/><path d="M11.5 19v2.5h6V20"/><rect x="15.8" y="16.2" width="3.4" height="3.8" rx=".8"/></svg></span>
+        <h3>Purdue University</h3><span class="yr">2012&ndash;2016</span>
+        <p>B.S. Chemical Engineering, emphasis in biological engineering</p>
+      </li>
       <li>
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 20h20"/><path d="M3 20l5-8 3 4 3-5 7 9"/><path d="M17 3c1.5 1.4 2 2.6 1.3 3.8-.4.7-1.2 1-1.8.8-.8-.3-1-1.2-.5-2"/></svg></span>
         <h3>Clorox</h3><span class="yr">2017&ndash;2021</span>
