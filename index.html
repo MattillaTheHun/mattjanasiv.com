@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matt Janas</title>
-<meta name="description" content="Chemical engineer and Michigan Ross MBA candidate (Tauber Institute for Global Operations). 9 years taking new technology from lab to plant. I build small digital twins for fun.">
+<meta name="description" content="Chemical engineer and Michigan Ross MBA candidate (Tauber Institute for Global Operations). 9 years taking new technology from lab to plant. I build digital twins and AI agents for fun.">
 <link rel="canonical" href="https://mattjanasiv.com/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
@@ -73,13 +73,18 @@ h1{font-size:clamp(36px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:
 .card img{display:block;width:100%;height:auto}
 .card .body{padding:22px 24px 24px}
 .card h3{margin:0 0 4px;font-size:22px;letter-spacing:-.01em}
-.card .q{margin:0 0 14px;color:var(--muted);font-style:italic}
 .card ul{margin:0 0 18px;padding-left:20px}
 .card li{margin-bottom:6px}
 .card .meta{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
 .chips{font:12px/1.4 var(--mono);color:var(--muted)}
 .repo{font:14px/1 var(--mono);text-decoration:none;white-space:nowrap}
 .repo:hover{text-decoration:underline}
+.plain{margin:0 0 14px;font-size:18px;line-height:1.5}
+.card .tech{font:12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.card figure.panel{background:#0f1114;color:#d7d9dc;font:13px/1.7 var(--mono);padding:22px 24px;border-bottom:1px solid var(--line);overflow-x:auto}
+.panel .h{color:#8b9099;display:block;margin-bottom:6px}
+.panel .up{color:#7ccf8a}.panel .dn{color:#e8782a}.panel .eq{color:#8b9099}
+.panel .sum{display:block;margin-top:10px;color:#fff}
 .note{font-size:13px;color:var(--muted);margin:-8px 0 16px}
 
 .personal p{max-width:40em;margin:0}
@@ -118,7 +123,7 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
   <section class="about" aria-labelledby="about">
     <p class="tag" id="about">About</p>
     <p>Before Ross, I spent nine years taking new process technology from lab to plant at Kraft Heinz, an agtech startup and Clorox, including optimizing the natural gas&ndash;fired drying operation at a Wyoming bentonite mine.</p>
-    <p>I build <strong>digital twins for fun</strong>: small simulations that turn messy real-world data into an operating decision. I&rsquo;m interested in operations, scale-up, industrial AI and autonomous manufacturing.</p>
+    <p>I build <strong>digital twins and AI agents for fun</strong>: small tools that turn messy real-world data into an operating decision. I&rsquo;m interested in operations, scale-up, industrial AI and autonomous manufacturing.</p>
     <div class="facts">
       <div><b>9 yrs</b><span>Lab-to-plant scale-up in industry</span></div>
       <div><b>3</b><span>Companies: Kraft Heinz, an agtech startup, Clorox</span></div>
@@ -130,12 +135,37 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
     <p class="tag" id="projects">Projects</p>
 
     <article class="card">
+      <figure class="panel" aria-label="The coach's weekly progression rule">
+        <span class="h"># weekly rule, applied to every exercise</span>
+        <span class="up">&uarr; hit the top of the rep range on every set &rarr; add weight</span><br>
+        <span class="eq">= in between &rarr; keep the weight, chase more reps</span><br>
+        <span class="dn">&darr; fell short of the range &rarr; back off ~10%</span>
+        <span class="sum">first automatic update: 10 increases, 2 back-offs</span>
+      </figure>
+      <div class="body">
+        <h3>AI Strength Coach</h3>
+        <p class="plain">I built an AI agent that acts as my personal trainer: it writes my program into my workout app, reads what I actually lifted, and adjusts every weight for next week.</p>
+        <p class="tech">Details</p>
+        <ul>
+          <li>After 14 logged sessions in five weeks, its first automatic update pushed <strong>10 weight increases and 2 back-offs</strong> into the app, each with a one-line reason.</li>
+          <li>The agent handles planning and judgment; the progression rule is plain, unit-tested Python, so every weight change is explainable and repeatable.</li>
+          <li>Lesson: automate every data feed. Weight tracking flowed automatically and stayed perfect; nutrition logging needed a manual export and lapsed.</li>
+        </ul>
+        <div class="meta">
+          <span class="chips">Claude (Claude Code) · Hevy API · Python</span>
+          <a class="repo" href="https://github.com/MattillaTheHun/ai-strength-coach">github.com/MattillaTheHun/ai-strength-coach &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
       <figure>
         <img src="img/f1-pit-window.webp" width="1400" height="675" loading="lazy" alt="Chart of tire wear per compound and the model's optimal pit window for the 2026 United States Grand Prix">
       </figure>
       <div class="body">
         <h3>F1 tire-degradation &amp; pit-window predictor</h3>
-        <p class="q">When should an F1 car pit?</p>
+        <p class="plain">I built a model that figures out how fast race tires wear out and when the car should pit. At the 2026 Austin Grand Prix, its window included the lap the race winner actually pitted.</p>
+        <p class="tech">Details</p>
         <ul>
           <li>Measures how much pace each tire loses per lap from official timing: <strong>0.04&ndash;0.18 s per lap of tire age</strong> across 12 compound-track combinations in four 2026 races.</li>
           <li>Modeling that wear predicts lap times <strong>27&ndash;42% more accurately</strong> than assuming tires don&rsquo;t wear, tested on drivers the model never saw.</li>
@@ -157,7 +187,8 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
       </figure>
       <div class="body">
         <h3>Swarm mining digital twin</h3>
-        <p class="q">Can a robot swarm mine a narrow rare-earth vein with no GPS?</p>
+        <p class="plain">A simulation of small mining robots that work like an ant colony, with no boss and no GPS. Treating it as an operations problem, the bottleneck turned out to be the charging station.</p>
+        <p class="tech">Details</p>
         <ul>
           <li>Small robots coordinate like a leafcutter ant colony: noisy sensor readings fuse into a shared Gaussian-process grade map, and digital &ldquo;pheromone&rdquo; beacons mark the way to ore.</li>
           <li>Pheromone trails recover <strong>5&ndash;10% more oxide with less waste rock</strong>.</li>
@@ -174,7 +205,7 @@ footer{max-width:880px;margin:0 auto;padding:28px 20px 48px;border-top:1px solid
 
   <section class="personal" aria-labelledby="offhours">
     <p class="tag" id="offhours">Off hours</p>
-    <p>Formula 1 (McLaren), sailing lessons in Berkeley, fitness and meal prep with an AI trainer agent I built myself, and Dungeons &amp; Dragons.</p>
+    <p>Formula 1 (McLaren), sailing lessons in Berkeley, fitness and meal prep (with the AI coach above), and Dungeons &amp; Dragons.</p>
   </section>
 
 </main>
